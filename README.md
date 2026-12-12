@@ -28,6 +28,12 @@ Notes, tags, collections and preferences are stored in this browser profile's In
 
 Markdown raw HTML is disabled and rendered output is sanitized. Markdown image embeds are not automatically loaded. Bookmark URLs accept only HTTP and HTTPS. The app makes no AI API, analytics or cloud-sync calls.
 
+## Architecture
+
+- **Local Persistence (`IndexedDB`):** Notes, tags, collections, and preferences are stored locally in the browser with autosave.
+- **Markdown & Code Highlighting:** Sanitized Markdown rendering with `[[Note title]]` backlink resolution and CodeMirror syntax highlighting.
+- **Offline PWA:** Application assets are precached for offline use after the first load.
+
 ## Development
 
 Requires Node.js 24+.
